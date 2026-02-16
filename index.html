@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ariane - Pour toi ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation épurée -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Ariane<span class="logo-dot">.</span></div>
+            <div class="nav-links">
+                <a href="#accueil" class="nav-link">Accueil</a>
+                <a href="#histoire" class="nav-link">Notre histoire</a>
+                <a href="#message" class="nav-link">Message</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero">
+        <!-- Fond avec cœurs subtils -->
+        <canvas id="heartsCanvas" class="hearts-canvas"></canvas>
+        
+        <div class="hero-content">
+            <span class="hero-subtitle">Pour toi,</span>
+            <h1 class="hero-title">
+                <span class="title-line">Ariane</span>
+            </h1>
+            
+            <!-- Compteur élégant -->
+            <div class="counter-elegant">
+                <span class="counter-number" id="daysCounter">0</span>
+                <span class="counter-text">jours depuis notre rencontre</span>
+            </div>
+            
+            <!-- Bouton message secret -->
+            <button class="btn-elegant" id="revealBtn">
+                <span class="btn-text">Lire mon message</span>
+                <span class="btn-icon">→</span>
+            </button>
+            
+            <!-- Message caché -->
+            <div class="message-reveal" id="secretMessage">
+                <div class="message-card">
+                    <p>Chaque jour à tes côtés est un cadeau précieux. Ta douceur éclaire ma vie, ton sourire illumine mes journées. Je t'aime, Ariane.</p>
+                    <span class="message-signature">Avec tout mon amour</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Élément décoratif -->
+        <div class="hero-decoration"></div>
+    </section>
+
+    <!-- Section Histoire (minimaliste) -->
+    <section id="histoire" class="story">
+        <div class="container">
+            <h2 class="section-title">Notre histoire</h2>
+            
+            <div class="timeline-minimal">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">15 Février 2025</span>
+                        <h3>Le premier jour</h3>
+                        <p>Le début de notre belle aventure.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Aujourd'hui</span>
+                        <h3>Toujours ensemble</h3>
+                        <p>Chaque moment passé avec toi est précieux.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Question -->
+    <section id="message" class="question">
+        <div class="container">
+            <h2 class="section-title">Une question pour toi</h2>
+            
+            <div class="question-card">
+                <p class="question-text">Est-ce que tu m'aimes ?</p>
+                
+                <div class="buttons-group">
+                    <button class="btn-yes" id="yesBtn">
+                        <span>Oui</span>
+                        <span class="btn-yes-icon">❤️</span>
+                    </button>
+                    
+                    <button class="btn-no" id="noBtn">
+                        <span>Non</span>
+                    </button>
+                </div>
+                
+                <div id="responseMessage" class="response-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer minimal -->
+    <footer class="footer">
+        <p>Créé avec amour, pour toi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
